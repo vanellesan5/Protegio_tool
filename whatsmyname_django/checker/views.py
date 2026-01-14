@@ -63,5 +63,3 @@ def api_search(request):
                 "exists":scan["exists"],
                 "status":scan["status"]
             })
-           
-        
